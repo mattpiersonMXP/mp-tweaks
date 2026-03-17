@@ -593,7 +593,18 @@ const AI_MACRO_CONFIGS = {
 			{ id: 'include_descriptions', type: 'checkbox', label: 'Generate descriptions', default: true },
 			{ id: 'emoji', type: 'checkbox', label: 'Add emoji prefixes' }
 		]
-	}
+	},
+	'amplify-path': {
+		title: 'AI Golden Path Amplifier',
+		description: 'Multiply your recent manual session into thousands of synthetic users with realistic drop-offs. Automatically generates semantic Behaviors & Metrics from the raw autocapture data.',
+		fields: [
+			{ id: 'lookback_minutes', type: 'number', label: 'Lookback Window (Minutes)', default: 15, min: 1, max: 60 },
+			{ id: 'num_users', type: 'number', label: 'Synthetic Users to Generate', default: 5000, min: 100, max: 50000 },
+			{ id: 'dropoff_rate', type: 'number', label: 'Average Step Drop-off (%)', default: 30, min: 0, max: 90 },
+			{ id: 'generate_behaviors', type: 'checkbox', label: 'Auto-generate Behaviors & Metrics', default: true },
+			{ id: 'mask_screen', type: 'checkbox', label: 'Mask PII in Session Replays (Meeple)', default: true }
+		]
+	},
 };
 
 // Debounce timer for saving field values

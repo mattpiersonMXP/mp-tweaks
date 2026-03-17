@@ -748,7 +748,8 @@ async function runAIMacro(macroType, params) {
 		'behaviors-metrics': 'https://mixpanel-power-tools-api-lmozz6xkha-uc.a.run.app/macro/ai-behaviors-metrics',
 		'tags': 'https://mixpanel-power-tools-api-lmozz6xkha-uc.a.run.app/macro/ai-tags',
 		'rename-reports': 'https://mixpanel-power-tools-api-lmozz6xkha-uc.a.run.app/macro/ai-rename-reports',
-		'rename-entities': 'https://mixpanel-power-tools-api-lmozz6xkha-uc.a.run.app/macro/ai-rename-entities'
+		'rename-entities': 'https://mixpanel-power-tools-api-lmozz6xkha-uc.a.run.app/macro/ai-rename-entities',
+		'amplify-path': 'http://localhost:8080/macro/ai-amplify-path'
 	};
 
 	const url = endpoints[macroType];
